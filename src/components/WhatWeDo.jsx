@@ -217,7 +217,7 @@ const ITEMS = [
     illustrationType: "build",
     title: "You build",
     tagline: "Visual Form & Template Canvas",
-    text: "Design dynamic booking, order, and lead generation forms with our intuitive builder. Categorize by Utility or Marketing, configure rich media buttons, and sync instantly with Meta.",
+    text: "Design dynamic booking, order, and lead generation forms with our intuitive builder. Categorize by Utility or Marketing, configure rich media and interactive buttons, and sync instantly with Meta.",
     illustration: <BuilderGlassIllustration />,
   },
   {
@@ -233,7 +233,7 @@ const ITEMS = [
     illustrationType: "grow",
     title: "You grow",
     tagline: "Real-Time Analytical Insights",
-    text: "Track your campaign ROI in real time. Watch open rates, click-through conversions, and customer inquiries directly inside a live analytical dashboard.",
+    text: "Track your campaign ROI in real time. Message read rates, click-through conversions, and customer inquiries directly inside a live analytical dashboard.",
     illustration: <GrowthGlassIllustration />,
   },
 ];

@@ -10,12 +10,12 @@ import {
 } from "lucide-react";
 
 const STEPS = [
-  { id: 0, title: "User Login", icon: LogIn },
+  { id: 0, title: "Signup/Login", icon: LogIn },
   { id: 1, title: "Subscription", icon: CreditCard },
   { id: 2, title: "Create Template", icon: FilePlus2 },
   { id: 3, title: "CRM Campaign", icon: Megaphone },
-  { id: 4, title: "Schedule & Contacts", icon: CalendarCheck },
-  { id: 5, title: "Channel Dispatch", icon: Send },
+  { id: 4, title: "Select Contacts & Schedule", icon: CalendarCheck },
+  { id: 5, title: "Send WhatsApp Messages", icon: Send },
 ];
 
 export default function Flow() {

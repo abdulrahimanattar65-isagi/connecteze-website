@@ -9,17 +9,17 @@ const FAQ_ITEMS = [
       "Connecteze charges a flat platform subscription fee. WhatsApp conversation fees (marketing, utility, service) are determined by Meta's official country-based rate cards and deducted directly from your messaging balance without hidden markups. Note: Charges apply only to successfully delivered messages. No charges are incurred for messages that fail to deliver.",
   },
   {
-    question: "Can I import existing contacts from Excel or CRM?",
+    question: "Can I import existing contacts from Excel or a CRM?",
     answer:
-      "Yes. You can import contacts via CSV or Excel files with custom attributes (such as first name, order ID, or city). We also offer instant webhooks and integrations with Shopify, WooCommerce, and standard CRMs.",
+      "Yes. You can import contacts via CSV or Excel files with custom attributes (such as first name, order ID, or city). We also offer instant webhooks and integrations with Shopify, WooCommerce, and supported CRM platform's.",
   },
 {
     question: "Can I use my existing WhatsApp phone number?",
     answer:
-      "No. To use the Connecteze platform, you need to purchase and register a dedicated business phone number. Existing personal WhatsApp numbers cannot be used for this platform please note that only one Account can be created per phone number ",
+      "No. To use the Connecteze platform, you need to purchase and register a dedicated business phone number. Existing personal WhatsApp numbers cannot be used for this platform please note that only one account can be created per phone number. ",
   },
   {
-    question: "How fast do bulk WhatsApp messages get delivered?",
+    question: "How quickly are bulk WhatsApp messages delivered?",
     answer:
       "Messages are dispatched through Meta's high-throughput Cloud API servers in real time, delivering thousands of notifications and marketing broadcasts within seconds to minutes.",
   },

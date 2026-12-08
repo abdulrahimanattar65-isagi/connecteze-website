@@ -5,18 +5,21 @@ const STEPS = [
   {
     icon: FormInput,
     title: "Create your form",
+    label: "Easy form creation",
     text: "Build a booking, order, or feedback form and share the link anywhere — your site, Instagram bio, or an ad.",
     color: "peach",
   },
   {
     icon: MousePointerClick,
     title: "Customer fills it in",
+    label: "Quick submission",
     text: "They complete it in seconds and hit submit — no app to download, no account to create.",
     color: "pink",
   },
   {
     icon: MessageCircleMore,
     title: "You get it on WhatsApp",
+    label: "Instant notification",
     text: "Every response lands straight in your WhatsApp, ready for you to confirm, reply, or fulfil.",
     color: "blue",
   },
@@ -46,7 +49,7 @@ export default function HowItWorks() {
             <path d="M215 105 C330 65 330 175 445 175 S575 75 685 120 S790 285 650 310 S450 260 315 330" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="5 8" />
           </svg>
           <div className="relative grid grid-cols-1 gap-9 md:min-h-[440px] md:grid-cols-2 md:gap-0">
-            {STEPS.map(({ icon: Icon, title, text, color }, index) => (
+            {STEPS.map(({ icon: Icon, title, label, text, color }, index) => (
               <article
                 key={title}
                 className={`how-it-works-note how-it-works-note-${index + 1} ${color} group relative mx-auto w-full max-w-[330px] rounded-[26px] p-5 pt-8 transition-transform duration-300 hover:scale-[1.035] ${inView ? "box-bounce" : "opacity-0"}`}
@@ -59,7 +62,7 @@ export default function HowItWorks() {
                     <h3 className="font-display text-[17px] font-700 leading-tight text-[#18231e]">{title}</h3>
                     <p className="mt-3 text-[13px] leading-relaxed text-[#34443b]">{text}</p>
                     <div className="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-[#34443b]/80">
-                      <Check size={13} /> Ready in minutes
+                      <Check size={13} /> {label}
                     </div>
                   </div>
                 </div>

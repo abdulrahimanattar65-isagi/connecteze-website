@@ -97,8 +97,8 @@ export default function Footer() {
           </div>
 
           <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#8FA59A] sm:flex-row">
-            <p>© 2026 Connecteze, All Rights Reserved.</p>
-            <p>Powered by <a href="https://spitel.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#25D366] hover:underline">Spitel Pvt.Ltd</a></p>
+            <p>© 2026 Connecteze. All Rights Reserved.</p>
+            <p>Powered by <a href="https://spitel.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#25D366] hover:underline">Spitel Pvt. Ltd.</a></p>
           </div>
         </div>
       </footer>
